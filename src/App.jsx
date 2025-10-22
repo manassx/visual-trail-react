@@ -1,6 +1,6 @@
 import CursorGallery from "./components/CursorGallery";
 import { useState } from "react";
-import "./app.css";
+import "./App.css";
 function App() {
   return (
     <>
