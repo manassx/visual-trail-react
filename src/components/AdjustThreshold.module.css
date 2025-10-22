@@ -1,0 +1,22 @@
+.adjustBtn {
+    background: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    margin: 2px 6px;
+}
+
+.about {
+    background: #fff;
+    color: black;
+    font-weight: 400;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px;
+}

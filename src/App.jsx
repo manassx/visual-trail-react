@@ -1,0 +1,15 @@
+import CursorGallery from "./components/CursorGallery";
+import { useState } from "react";
+import "./app.css";
+function App() {
+  return (
+    <>
+      <CursorGallery />
+      <div className="mobile-message">
+        <p>This experience is optimized for desktop.</p>
+      </div>
+    </>
+  );
+}
+
+export default App;
